@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Anthony Flex-Up</title>
+  <link rel="stylesheet" href="flex.css">
+</head>
+<body>
+  <!-- Capa -->
+  <header class="cover">
+    <div class="overlay"></div>
+    <img src="tfc.png" alt="Foto de perfil" class="profile-pic">
+    <h1>Anthony Flex-Up</h1>
+    <p>Artista de Angola • R&B/Soul</p>
+  </header>
+
+  <!-- Sobre -->
+  <section class="card">
+    <h2>Sobre o Artista</h2>
+    <p>
+      Anthony Flex-Up, o astro angolano que está revolucionando a cena musical com seu talento inigualável!
+      Criado em Angola, descobriu sua paixão pela música desde cedo e decidiu seguir seus sonhos.
+      Influenciado pela cultura afro e pela música nigeriana, é fã de Kuami Eugene, Khaid, Olamide e Omalay.
+    </p>
+  </section>
+
+  <!-- Lançamentos -->
+  <section class="card">
+    <h2>Últimos Lançamentos</h2>
+
+    <div class="musica">
+      <h3>🎵 Tarde Demais</h3>
+      <audio controls>
+        <source src="tarde__demais.mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+      </audio>
+      <button onclick="baixar('tarde__demais.mp3')"> Baixar</button>
+    </div>
+
+    <div class="musica">
+      <h3>🎵 Perdão Pai</h3>
+      <audio controls>
+        <source src="perdão_pai.mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+      </audio>
+      <button onclick="baixar('perdão_pai.mp3')"> Baixar</button>
+    </div>
+  </section>
+
+  <!-- Videoclipes -->
+  <section class="card">
+    <h2>Videoclipes</h2>
+    <iframe width="100%" height="315" src="https://www.youtube.com/embed/ScMzIvxBSi4" frameborder="0" allowfullscreen></iframe>
+  </section>
+
+  <!-- Contato -->
+  <section class="card">
+    <h2>Contactar-me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu e-mail" required>
+      <textarea placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Navegação inferior -->
+  <footer class="bottom-nav">
+    <a href="#home">🏠</a>
+    <a href="#lancamentos">🎧</a>
+    <a href="#videos">📹</a>
+    <a href="#contact">📩</a>
+  </footer>
+
+  <script src="flex.js"></script>
+</body>
+</html>
